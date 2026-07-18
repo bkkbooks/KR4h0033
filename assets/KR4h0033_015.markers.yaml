@@ -65,6 +65,7 @@ markers:
   - {type: substitution, offset: 109, original: 无, replacement: 無, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16186}}
   - {type: punctuation, offset: 113, content: (, id: KR4h0033_krp_015-bkkpn1}
   - {type: substitution, offset: 113, original: 晁, replacement: 朝, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19766}}
+  - {type: voice, offset: 113, length: 11, name: note, id: n1}
   - {type: substitution, offset: 114, original: 无, replacement: 無, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16186}}
   - {type: punctuation, offset: 117, content: /, id: KR4h0033_krp_015-bkkpn2}
   - {type: punctuation, offset: 121, content: ), id: KR4h0033_krp_015-bkkpn3}
@@ -707,6 +708,7 @@ markers:
   - {type: line-break, offset: 2347, content: '', id: KR4h0033_WYG_015-9a07}
   - {type: indent, offset: 2347, content: 　　　, id: KR4h0033_krp_015-bkkind14}
   - {type: punctuation, offset: 2353, content: (, id: KR4h0033_krp_015-bkkpn7}
+  - {type: voice, offset: 2353, length: 118, name: note, id: n2}
   - {type: punctuation, offset: 2365, content: /, id: KR4h0033_krp_015-bkkpn8}
   - {type: substitution, offset: 2375, original: 閒, replacement: 間, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16567}}
   - {type: punctuation, offset: 2377, content: ), id: KR4h0033_krp_015-bkkpn9}
@@ -1343,4 +1345,4 @@ markers:
 
       ', id: KR4h0033_krp_015-bkkkrnewl287}
   back: []
-hash: sha256:4f0e78e2b69c51848871a7969a9c35a43b23184607d6d32d370e3860bb2cc4dd
+hash: sha256:bc4d51eab8157c513c0268bb2154494452f7e8c81d93e620d7f242a5f6829d98
